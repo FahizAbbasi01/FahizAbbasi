@@ -1,4 +1,4 @@
-# FahizAbbasi
+# FahizAbbasi01
 
 ![Header Image](https://your-image-link.com/banner.png)
 
@@ -20,5 +20,6 @@
 
 ## 📫 Contact Me
 
+- GitHub: [https://github.com/FahizAbbasi01](https://github.com/FahizAbbasi01)  
 - Email: [fahizabbasi010@gmail.com](mailto:fahizabbasi010@gmail.com)  
 - LinkedIn: [https://www.linkedin.com/in/fahiz-ahmed-abbasi-301250297/](https://www.linkedin.com/in/fahiz-ahmed-abbasi-301250297/)
